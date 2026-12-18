@@ -1,0 +1,44 @@
+{
+	"apiVersion": 3,
+	"name": "dr-slon-map/map",
+	"title": "Dr.Slon Map",
+	"category": "embed",
+	"icon": "location-alt",
+	"description": "A map that loads only after a click, so no third-party cookies load before consent.",
+	"keywords": [ "map", "yandex", "google", "карта", "consent" ],
+	"textdomain": "dr-slon-map",
+	"attributes": {
+		"src": {
+			"type": "string",
+			"default": ""
+		},
+		"height": {
+			"type": "number",
+			"default": 400
+		},
+		"consentText": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonLabel": {
+			"type": "string",
+			"default": ""
+		},
+		"privacyNote": {
+			"type": "string",
+			"default": ""
+		},
+		"title": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"anchor": true
+	},
+	"editorScript": "dr-slon-map-editor",
+	"editorStyle": "file:./editor.css",
+	"style": "dr-slon-map"
+}
